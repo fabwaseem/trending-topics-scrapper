@@ -96,8 +96,10 @@ content-scraper/
 ## Author
 
 **Waseem Anjum**  
-Website: [waseemanjum.com](https://waseemanjum.com)
+Website: [fabwaseem.com](https://fabwaseem.com)
 
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+Built by [Waseem Anjum](https://fabwaseem.com).
